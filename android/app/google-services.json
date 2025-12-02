@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085711138680",
+    "project_id": "loanmedia-8bf0c",
+    "storage_bucket": "loanmedia-8bf0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085711138680:android:2d5e44f137dcb155b0528d",
+        "android_client_info": {
+          "package_name": "com.example.loanmedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqrP6P_SGlM0v8EkChMTegVHp-r9cP3XQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
